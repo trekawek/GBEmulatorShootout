@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "emulatorId": "emmy",
-  "runId": "legacy-1797101655",
+  "runId": "legacy-1797186215",
   "runState": "legacy",
-  "testedAt": "2026-12-12T18:54:15.497524Z",
+  "testedAt": "2026-12-13T18:23:35.168782Z",
   "emulatorVersion": null,
   "catalogId": "catalog-51bc0aea4c76",
   "catalogUrl": "data/catalogs/catalog-51bc0aea4c76.json",
@@ -21,15 +21,15 @@
     "importedLegacy": true
   },
   "counts": {
-    "pass": 90,
-    "fail": 111,
+    "pass": 89,
+    "fail": 112,
     "info": 2,
     "error": 0,
     "skipped": 0,
     "missing": 61
   },
   "score": {
-    "value": 92,
+    "value": 91,
     "recorded": 203
   },
   "results": [
@@ -44,10 +44,10 @@
       "sourceUrl": null,
       "status": "info",
       "reason": null,
-      "startupSeconds": 1.9999999949504854e-06,
-      "runtimeSeconds": 7.062394100000006,
+      "startupSeconds": 3.999999989900971e-06,
+      "runtimeSeconds": 7.035521399999993,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/acid-which-gb-dmg-dmg-0669633f.png",
+        "url": "screenshots/emmy/legacy-1797186215/acid-which-gb-dmg-dmg-0669633f.png",
         "width": 160,
         "height": 144
       }
@@ -63,10 +63,10 @@
       "sourceUrl": null,
       "status": "info",
       "reason": null,
-      "startupSeconds": 2.300000005561742e-06,
-      "runtimeSeconds": 7.040756200000004,
+      "startupSeconds": 2.0999999605919584e-06,
+      "runtimeSeconds": 7.020257000000015,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/acid-which-gb-gbc-cgb-38eb7aac.png",
+        "url": "screenshots/emmy/legacy-1797186215/acid-which-gb-gbc-cgb-38eb7aac.png",
         "width": 160,
         "height": 144
       }
@@ -82,10 +82,10 @@
       "sourceUrl": "https://github.com/mattcurrie/dmg-acid2",
       "status": "pass",
       "reason": null,
-      "startupSeconds": 1.2999999796647899e-06,
-      "runtimeSeconds": 0.11630449999998405,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 0.12158500000003869,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/acid-dmg-acid2-gb-dmg-b16e8597.png",
+        "url": "screenshots/emmy/legacy-1797186215/acid-dmg-acid2-gb-dmg-b16e8597.png",
         "width": 160,
         "height": 144
       }
@@ -99,12 +99,12 @@
       "system": "cgb",
       "description": "Rendering test for color GameBoy.",
       "sourceUrl": "https://github.com/mattcurrie/cgb-acid2",
-      "status": "pass",
+      "status": "fail",
       "reason": null,
-      "startupSeconds": 1.1999999856016075e-06,
-      "runtimeSeconds": 0.11755990000000338,
+      "startupSeconds": 8.000000093488779e-07,
+      "runtimeSeconds": 7.059395499999994,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/acid-cgb-acid2-gbc-cgb-88e4b3b3.png",
+        "url": "screenshots/emmy/legacy-1797186215/acid-cgb-acid2-gbc-cgb-88e4b3b3.png",
         "width": 160,
         "height": 144
       }
@@ -120,10 +120,10 @@
       "sourceUrl": "https://github.com/mattcurrie/cgb-acid-hell",
       "status": "fail",
       "reason": null,
-      "startupSeconds": 1.3000000080864993e-06,
-      "runtimeSeconds": 7.0107519000000025,
+      "startupSeconds": 6.000000212225132e-07,
+      "runtimeSeconds": 7.100994599999979,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/acid-cgb-acid-hell-gbc-cgb-ee00bb31.png",
+        "url": "screenshots/emmy/legacy-1797186215/acid-cgb-acid-hell-gbc-cgb-ee00bb31.png",
         "width": 160,
         "height": 144
       }
@@ -140,9 +140,9 @@
       "status": "pass",
       "reason": null,
       "startupSeconds": 8.999999749903509e-07,
-      "runtimeSeconds": 1.0020827999999824,
+      "runtimeSeconds": 0.9991137000000094,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cpu-instrs-01-special-gb-dmg-cffd5d76.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cpu-instrs-01-special-gb-dmg-cffd5d76.png",
         "width": 160,
         "height": 144
       }
@@ -158,10 +158,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.999999974752427e-07,
-      "runtimeSeconds": 0.22758650000000102,
+      "startupSeconds": 1.1999999856016075e-06,
+      "runtimeSeconds": 0.23932210000003806,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cpu-instrs-02-interrupts-gb-dmg-4b97e44a.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cpu-instrs-02-interrupts-gb-dmg-4b97e44a.png",
         "width": 160,
         "height": 144
       }
@@ -177,10 +177,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 1.099999991538425e-06,
-      "runtimeSeconds": 0.8882897999999955,
+      "startupSeconds": 6.000000212225132e-07,
+      "runtimeSeconds": 0.9729538999999932,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cpu-instrs-03-op-sp-hl-gb-dmg-8216b96f.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cpu-instrs-03-op-sp-hl-gb-dmg-8216b96f.png",
         "width": 160,
         "height": 144
       }
@@ -194,12 +194,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "fail",
+      "status": "pass",
       "reason": null,
-      "startupSeconds": 8.000000093488779e-07,
-      "runtimeSeconds": 8.017661799999985,
+      "startupSeconds": 7.00000043707405e-07,
+      "runtimeSeconds": 1.1052368000000001,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cpu-instrs-04-op-r-imm-gb-dmg-f1f9114b.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cpu-instrs-04-op-r-imm-gb-dmg-f1f9114b.png",
         "width": 160,
         "height": 144
       }
@@ -215,10 +215,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.000000034120603e-07,
-      "runtimeSeconds": 1.4327179999999942,
+      "startupSeconds": 1.0000000543186616e-06,
+      "runtimeSeconds": 1.4877288000000135,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cpu-instrs-05-op-rp-gb-dmg-8a4b3fbc.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cpu-instrs-05-op-rp-gb-dmg-8a4b3fbc.png",
         "width": 160,
         "height": 144
       }
@@ -234,10 +234,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.000000034120603e-07,
-      "runtimeSeconds": 0.33809790000000817,
+      "startupSeconds": 1.1000000199601345e-06,
+      "runtimeSeconds": 0.3529758999999899,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cpu-instrs-06-ld-r-r-gb-dmg-55b14397.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cpu-instrs-06-ld-r-r-gb-dmg-55b14397.png",
         "width": 160,
         "height": 144
       }
@@ -253,10 +253,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 8.000000093488779e-07,
-      "runtimeSeconds": 0.3401608000000067,
+      "startupSeconds": 5.999999643790943e-07,
+      "runtimeSeconds": 0.3599328999999898,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cpu-instrs-07-jr-jp-call-ret-rst-gb-dmg-c71bd785.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cpu-instrs-07-jr-jp-call-ret-rst-gb-dmg-c71bd785.png",
         "width": 160,
         "height": 144
       }
@@ -272,10 +272,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 7.999999809271685e-07,
-      "runtimeSeconds": 0.3303375999999787,
+      "startupSeconds": 1.3000000080864993e-06,
+      "runtimeSeconds": 0.23357599999997092,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cpu-instrs-08-misc-instrs-gb-dmg-00795987.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cpu-instrs-08-misc-instrs-gb-dmg-00795987.png",
         "width": 160,
         "height": 144
       }
@@ -291,10 +291,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 7.000000152856956e-07,
-      "runtimeSeconds": 3.417634700000008,
+      "startupSeconds": 1.1000000199601345e-06,
+      "runtimeSeconds": 3.4590250999999625,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cpu-instrs-09-op-r-r-gb-dmg-78b33163.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cpu-instrs-09-op-r-r-gb-dmg-78b33163.png",
         "width": 160,
         "height": 144
       }
@@ -311,9 +311,9 @@
       "status": "pass",
       "reason": null,
       "startupSeconds": 8.000000093488779e-07,
-      "runtimeSeconds": 5.090810299999987,
+      "runtimeSeconds": 5.1263644,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cpu-instrs-10-bit-ops-gb-dmg-60628809.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cpu-instrs-10-bit-ops-gb-dmg-60628809.png",
         "width": 160,
         "height": 144
       }
@@ -329,10 +329,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.999999974752427e-07,
-      "runtimeSeconds": 6.2521535999999855,
+      "startupSeconds": 1.1000000199601345e-06,
+      "runtimeSeconds": 6.341030900000021,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cpu-instrs-11-op-a-hl-gb-dmg-f37eee43.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cpu-instrs-11-op-a-hl-gb-dmg-f37eee43.png",
         "width": 160,
         "height": 144
       }
@@ -346,12 +346,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "fail",
+      "status": "pass",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 7.552507300000002,
+      "startupSeconds": 6.000000212225132e-07,
+      "runtimeSeconds": 0.6176994999999579,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-halt-bug-gb-dmg-6bd4a24d.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-halt-bug-gb-dmg-6bd4a24d.png",
         "width": 160,
         "height": 144
       }
@@ -367,10 +367,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.999999749903509e-07,
-      "runtimeSeconds": 6.6086124999999925,
+      "startupSeconds": 9.999999974752427e-07,
+      "runtimeSeconds": 6.500636899999961,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-instr-timing-gb-dmg-584a3698.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-instr-timing-gb-dmg-584a3698.png",
         "width": 160,
         "height": 144
       }
@@ -386,10 +386,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 7.025134699999967,
+      "startupSeconds": 8.999999749903509e-07,
+      "runtimeSeconds": 7.121184599999992,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-interrupt-time-gb-cgb-4d659e2c.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-interrupt-time-gb-cgb-4d659e2c.png",
         "width": 160,
         "height": 144
       }
@@ -405,10 +405,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 4.999999987376214e-07,
-      "runtimeSeconds": 6.506692100000009,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 6.5118984999999725,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-mem-timing-01-read-timing-gb-dmg-547bd6f6.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-mem-timing-01-read-timing-gb-dmg-547bd6f6.png",
         "width": 160,
         "height": 144
       }
@@ -424,10 +424,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.000000093488779e-07,
-      "runtimeSeconds": 6.604043999999988,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 6.610361999999952,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-mem-timing-02-write-timing-gb-dmg-1f4d9a88.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-mem-timing-02-write-timing-gb-dmg-1f4d9a88.png",
         "width": 160,
         "height": 144
       }
@@ -443,10 +443,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.000000093488779e-07,
-      "runtimeSeconds": 6.603690300000039,
+      "startupSeconds": 1.0999999631167157e-06,
+      "runtimeSeconds": 6.570254699999964,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-mem-timing-03-modify-timing-gb-dmg-01c8cea5.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-mem-timing-03-modify-timing-gb-dmg-01c8cea5.png",
         "width": 160,
         "height": 144
       }
@@ -462,10 +462,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.999999749903509e-07,
-      "runtimeSeconds": 6.5815706000000205,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 6.518903800000089,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-mem-timing-2-01-read-timing-gb-dmg-20f1120e.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-mem-timing-2-01-read-timing-gb-dmg-20f1120e.png",
         "width": 160,
         "height": 144
       }
@@ -481,10 +481,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 4.999999987376214e-07,
-      "runtimeSeconds": 6.5651251999999545,
+      "startupSeconds": 8.000000661922968e-07,
+      "runtimeSeconds": 6.52152430000001,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-mem-timing-2-02-write-timing-gb-dmg-c1785f08.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-mem-timing-2-02-write-timing-gb-dmg-c1785f08.png",
         "width": 160,
         "height": 144
       }
@@ -500,10 +500,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 6.000000212225132e-07,
-      "runtimeSeconds": 6.56212690000001,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 6.512627800000018,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-mem-timing-2-03-modify-timing-gb-dmg-8bbbccfc.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-mem-timing-2-03-modify-timing-gb-dmg-8bbbccfc.png",
         "width": 160,
         "height": 144
       }
@@ -519,10 +519,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.000000093488779e-07,
-      "runtimeSeconds": 6.509533199999964,
+      "startupSeconds": 8.000000661922968e-07,
+      "runtimeSeconds": 6.516179299999976,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-oam-bug-1-lcd-sync-gb-dmg-5e66d0de.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-oam-bug-1-lcd-sync-gb-dmg-5e66d0de.png",
         "width": 160,
         "height": 144
       }
@@ -539,9 +539,9 @@
       "status": "fail",
       "reason": null,
       "startupSeconds": 6.999999868639861e-07,
-      "runtimeSeconds": 6.502928600000018,
+      "runtimeSeconds": 6.607687300000066,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-oam-bug-2-causes-gb-dmg-b608de0a.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-oam-bug-2-causes-gb-dmg-b608de0a.png",
         "width": 160,
         "height": 144
       }
@@ -557,10 +557,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 8.000000093488779e-07,
-      "runtimeSeconds": 0.6804841999999667,
+      "startupSeconds": 8.99999918146932e-07,
+      "runtimeSeconds": 0.6052713999999924,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-oam-bug-3-non-causes-gb-dmg-ae05f385.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-oam-bug-3-non-causes-gb-dmg-ae05f385.png",
         "width": 160,
         "height": 144
       }
@@ -576,10 +576,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 5.999999643790943e-07,
-      "runtimeSeconds": 7.071459000000004,
+      "startupSeconds": 7.000001005508238e-07,
+      "runtimeSeconds": 7.104311699999926,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-oam-bug-4-scanline-timing-gb-dmg-2da61991.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-oam-bug-4-scanline-timing-gb-dmg-2da61991.png",
         "width": 160,
         "height": 144
       }
@@ -595,10 +595,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.000000093488779e-07,
-      "runtimeSeconds": 7.076342099999977,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 7.057008300000007,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-oam-bug-5-timing-bug-gb-dmg-ee74faf3.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-oam-bug-5-timing-bug-gb-dmg-ee74faf3.png",
         "width": 160,
         "height": 144
       }
@@ -614,10 +614,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 8.000000093488779e-07,
-      "runtimeSeconds": 0.565083799999968,
+      "startupSeconds": 6.000000212225132e-07,
+      "runtimeSeconds": 0.589030399999956,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-oam-bug-6-timing-no-bug-gb-dmg-607a177d.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-oam-bug-6-timing-no-bug-gb-dmg-607a177d.png",
         "width": 160,
         "height": 144
       }
@@ -633,10 +633,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.999999974752427e-07,
-      "runtimeSeconds": 7.051135400000021,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 7.078767699999958,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-oam-bug-8-instr-effect-gb-dmg-9ca7f84f.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-oam-bug-8-instr-effect-gb-dmg-9ca7f84f.png",
         "width": 160,
         "height": 144
       }
@@ -652,10 +652,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 0.5532280000000469,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 0.5481436999999687,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-dmg-sound-01-registers-gb-dmg-dd73c6e4.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-dmg-sound-01-registers-gb-dmg-dd73c6e4.png",
         "width": 160,
         "height": 144
       }
@@ -671,10 +671,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 8.999999749903509e-07,
-      "runtimeSeconds": 3.201719099999991,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 3.2196497000001045,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-dmg-sound-02-len-ctr-gb-dmg-081a2fae.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-dmg-sound-02-len-ctr-gb-dmg-081a2fae.png",
         "width": 160,
         "height": 144
       }
@@ -690,10 +690,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.000000093488779e-07,
-      "runtimeSeconds": 23.536534899999992,
+      "startupSeconds": 8.99999918146932e-07,
+      "runtimeSeconds": 23.516703199999938,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-dmg-sound-03-trigger-gb-dmg-dfb2b658.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-dmg-sound-03-trigger-gb-dmg-dfb2b658.png",
         "width": 160,
         "height": 144
       }
@@ -709,10 +709,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.000000093488779e-07,
-      "runtimeSeconds": 7.500660299999993,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 7.589783500000067,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-dmg-sound-04-sweep-gb-dmg-9193ca89.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-dmg-sound-04-sweep-gb-dmg-9193ca89.png",
         "width": 160,
         "height": 144
       }
@@ -728,10 +728,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 1.0000000543186616e-06,
-      "runtimeSeconds": 7.530776899999978,
+      "startupSeconds": 1.0999999631167157e-06,
+      "runtimeSeconds": 7.586746500000004,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-dmg-sound-05-sweep-details-gb-dmg-3a3cf981.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-dmg-sound-05-sweep-details-gb-dmg-3a3cf981.png",
         "width": 160,
         "height": 144
       }
@@ -747,10 +747,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 1.0999999631167157e-06,
-      "runtimeSeconds": 0.4478608999999665,
+      "startupSeconds": 9.999999974752427e-07,
+      "runtimeSeconds": 0.35970450000002074,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-dmg-sound-06-overflow-on-trigger-gb-dmg-5428a1fc.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-dmg-sound-06-overflow-on-trigger-gb-dmg-5428a1fc.png",
         "width": 160,
         "height": 144
       }
@@ -766,10 +766,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.999999749903509e-07,
-      "runtimeSeconds": 7.55148539999999,
+      "startupSeconds": 8.000000661922968e-07,
+      "runtimeSeconds": 7.523097100000086,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-dmg-sound-07-len-sweep-period-sync-gb-dmg-ef480eef.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-dmg-sound-07-len-sweep-period-sync-gb-dmg-ef480eef.png",
         "width": 160,
         "height": 144
       }
@@ -785,10 +785,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 6.999999868639861e-07,
-      "runtimeSeconds": 7.594783099999972,
+      "startupSeconds": 9.999999974752427e-07,
+      "runtimeSeconds": 7.569948499999896,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-dmg-sound-08-len-ctr-during-power-gb-dmg-94b9b87f.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-dmg-sound-08-len-ctr-during-power-gb-dmg-94b9b87f.png",
         "width": 160,
         "height": 144
       }
@@ -804,10 +804,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.999999749903509e-07,
-      "runtimeSeconds": 6.5789985000000115,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 6.597064899999964,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-dmg-sound-09-wave-read-while-on-gb-dmg-6bce549d.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-dmg-sound-09-wave-read-while-on-gb-dmg-6bce549d.png",
         "width": 160,
         "height": 144
       }
@@ -823,10 +823,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.000000093488779e-07,
-      "runtimeSeconds": 10.54607470000002,
+      "startupSeconds": 7.000001005508238e-07,
+      "runtimeSeconds": 10.590843000000064,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-dmg-sound-10-wave-trigger-while-on-gb-dmg-9186e94d.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-dmg-sound-10-wave-trigger-while-on-gb-dmg-9186e94d.png",
         "width": 160,
         "height": 144
       }
@@ -842,10 +842,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 1.1999999856016075e-06,
-      "runtimeSeconds": 6.595022099999994,
+      "startupSeconds": 8.000000661922968e-07,
+      "runtimeSeconds": 6.534552800000029,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-dmg-sound-11-regs-after-power-gb-dmg-6dc2c147.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-dmg-sound-11-regs-after-power-gb-dmg-6dc2c147.png",
         "width": 160,
         "height": 144
       }
@@ -861,10 +861,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 5.999999643790943e-07,
-      "runtimeSeconds": 10.594658699999968,
+      "startupSeconds": 6.000000212225132e-07,
+      "runtimeSeconds": 10.548417599999993,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-dmg-sound-12-wave-write-while-on-gb-dmg-765a84aa.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-dmg-sound-12-wave-write-while-on-gb-dmg-765a84aa.png",
         "width": 160,
         "height": 144
       }
@@ -880,10 +880,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 0.5690676000000394,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 0.6012868000000253,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cgb-sound-01-registers-gb-cgb-962f11c5.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cgb-sound-01-registers-gb-cgb-962f11c5.png",
         "width": 160,
         "height": 144
       }
@@ -899,10 +899,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 8.999999749903509e-07,
-      "runtimeSeconds": 3.2925722999999607,
+      "startupSeconds": 8.000000661922968e-07,
+      "runtimeSeconds": 3.2376948999999513,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cgb-sound-02-len-ctr-gb-cgb-2cde1cfa.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cgb-sound-02-len-ctr-gb-cgb-2cde1cfa.png",
         "width": 160,
         "height": 144
       }
@@ -918,10 +918,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 23.519677200000046,
+      "startupSeconds": 5.000000555810402e-07,
+      "runtimeSeconds": 23.52208900000005,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cgb-sound-03-trigger-gb-cgb-62801ad3.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cgb-sound-03-trigger-gb-cgb-62801ad3.png",
         "width": 160,
         "height": 144
       }
@@ -937,10 +937,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 1.9199999996999395e-05,
-      "runtimeSeconds": 8.061440500000003,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 8.111161300000049,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cgb-sound-04-sweep-gb-cgb-c659f04f.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cgb-sound-04-sweep-gb-cgb-c659f04f.png",
         "width": 160,
         "height": 144
       }
@@ -956,10 +956,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.999999974752427e-07,
-      "runtimeSeconds": 17.590228500000023,
+      "startupSeconds": 4.999999418942025e-07,
+      "runtimeSeconds": 17.618201,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cgb-sound-05-sweep-details-gb-cgb-122d1068.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cgb-sound-05-sweep-details-gb-cgb-122d1068.png",
         "width": 160,
         "height": 144
       }
@@ -976,9 +976,9 @@
       "status": "pass",
       "reason": null,
       "startupSeconds": 8.000000661922968e-07,
-      "runtimeSeconds": 0.3592233000000533,
+      "runtimeSeconds": 0.38063919999990503,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cgb-sound-06-overflow-on-trigger-gb-cgb-cff874cf.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cgb-sound-06-overflow-on-trigger-gb-cgb-cff874cf.png",
         "width": 160,
         "height": 144
       }
@@ -994,10 +994,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 7.08671240000001,
+      "startupSeconds": 4.129999990709621e-05,
+      "runtimeSeconds": 7.073720499999922,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cgb-sound-07-len-sweep-period-sync-gb-cgb-c26ce5bc.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cgb-sound-07-len-sweep-period-sync-gb-cgb-c26ce5bc.png",
         "width": 160,
         "height": 144
       }
@@ -1011,12 +1011,12 @@
       "system": "cgb",
       "description": null,
       "sourceUrl": null,
-      "status": "fail",
+      "status": "pass",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 9.097283299999958,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 0.8648384000000533,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cgb-sound-08-len-ctr-during-power-gb-cgb-e3d75429.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cgb-sound-08-len-ctr-during-power-gb-cgb-e3d75429.png",
         "width": 160,
         "height": 144
       }
@@ -1032,10 +1032,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 5.000000555810402e-07,
-      "runtimeSeconds": 7.075120799999922,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 7.039084600000024,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cgb-sound-09-wave-read-while-on-gb-cgb-efcaf116.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cgb-sound-09-wave-read-while-on-gb-cgb-efcaf116.png",
         "width": 160,
         "height": 144
       }
@@ -1049,12 +1049,12 @@
       "system": "cgb",
       "description": null,
       "sourceUrl": null,
-      "status": "pass",
+      "status": "fail",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 1.3875716000000011,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 10.521279499999991,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cgb-sound-10-wave-trigger-while-on-gb-cgb-2789e4c0.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cgb-sound-10-wave-trigger-while-on-gb-cgb-2789e4c0.png",
         "width": 160,
         "height": 144
       }
@@ -1070,10 +1070,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.999999974752427e-07,
-      "runtimeSeconds": 7.090060899999912,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 7.1144811000000345,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cgb-sound-11-regs-after-power-gb-cgb-ca02c1f6.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cgb-sound-11-regs-after-power-gb-cgb-ca02c1f6.png",
         "width": 160,
         "height": 144
       }
@@ -1089,10 +1089,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 7.0551838999999745,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 7.028748999999948,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/blargg-cgb-sound-12-wave-gb-cgb-4c83bcb2.png",
+        "url": "screenshots/emmy/legacy-1797186215/blargg-cgb-sound-12-wave-gb-cgb-4c83bcb2.png",
         "width": 160,
         "height": 144
       }
@@ -1108,10 +1108,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 6.0177605000000085,
+      "startupSeconds": 6.000000212225132e-07,
+      "runtimeSeconds": 6.097442099999967,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/daid-ppu-scanline-bgp-gb-dmg-dmg-5f7dae47.png",
+        "url": "screenshots/emmy/legacy-1797186215/daid-ppu-scanline-bgp-gb-dmg-dmg-5f7dae47.png",
         "width": 160,
         "height": 144
       }
@@ -1127,10 +1127,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 6.08559809999997,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 6.049669399999971,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/daid-ppu-scanline-bgp-gb-gbc-cgb-5de4d6ea.png",
+        "url": "screenshots/emmy/legacy-1797186215/daid-ppu-scanline-bgp-gb-gbc-cgb-5de4d6ea.png",
         "width": 160,
         "height": 144
       }
@@ -1146,10 +1146,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 6.076974199999995,
+      "startupSeconds": 1.0999999631167157e-06,
+      "runtimeSeconds": 6.034036399999991,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/daid-stop-instr-gb-dmg-dmg-4117a58f.png",
+        "url": "screenshots/emmy/legacy-1797186215/daid-stop-instr-gb-dmg-dmg-4117a58f.png",
         "width": 160,
         "height": 144
       }
@@ -1166,9 +1166,9 @@
       "status": "fail",
       "reason": null,
       "startupSeconds": 6.999999868639861e-07,
-      "runtimeSeconds": 6.0727064000000155,
+      "runtimeSeconds": 6.064411899999982,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/daid-stop-instr-gb-gbc-cgb-6ca6899d.png",
+        "url": "screenshots/emmy/legacy-1797186215/daid-stop-instr-gb-gbc-cgb-6ca6899d.png",
         "width": 160,
         "height": 144
       }
@@ -1184,10 +1184,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 6.042308700000035,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 6.026132399999938,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/daid-stop-instr-gbc-mode3-gb-cgb-705e7fd0.png",
+        "url": "screenshots/emmy/legacy-1797186215/daid-stop-instr-gbc-mode3-gb-cgb-705e7fd0.png",
         "width": 160,
         "height": 144
       }
@@ -1203,10 +1203,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 4.999999418942025e-07,
-      "runtimeSeconds": 6.051772700000015,
+      "startupSeconds": 1.5999999050109182e-06,
+      "runtimeSeconds": 6.051935100000037,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/daid-speed-switch-timing-div-gbc-cgb-d436edd5.png",
+        "url": "screenshots/emmy/legacy-1797186215/daid-speed-switch-timing-div-gbc-cgb-d436edd5.png",
         "width": 160,
         "height": 144
       }
@@ -1222,10 +1222,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 4.999999418942025e-07,
-      "runtimeSeconds": 6.0184852000001,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 6.053510299999971,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/daid-speed-switch-timing-ly-gbc-cgb-bd931d6c.png",
+        "url": "screenshots/emmy/legacy-1797186215/daid-speed-switch-timing-ly-gbc-cgb-bd931d6c.png",
         "width": 160,
         "height": 144
       }
@@ -1241,10 +1241,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.000000661922968e-07,
-      "runtimeSeconds": 6.03030810000007,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 6.095938299999943,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/daid-speed-switch-timing-stat-gbc-cgb-e14b6b04.png",
+        "url": "screenshots/emmy/legacy-1797186215/daid-speed-switch-timing-stat-gbc-cgb-e14b6b04.png",
         "width": 160,
         "height": 144
       }
@@ -1275,10 +1275,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 5.999999075356754e-07,
-      "runtimeSeconds": 15.0662959,
+      "startupSeconds": 1.1000000768035534e-06,
+      "runtimeSeconds": 15.074248000000011,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/ax6-rtc3test-1-gb-cgb-a5e04b04.png",
+        "url": "screenshots/emmy/legacy-1797186215/ax6-rtc3test-1-gb-cgb-a5e04b04.png",
         "width": 160,
         "height": 144
       }
@@ -1294,10 +1294,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 13.05273770000008,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 13.055892999999969,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/ax6-rtc3test-2-gb-cgb-c729fd95.png",
+        "url": "screenshots/emmy/legacy-1797186215/ax6-rtc3test-2-gb-cgb-c729fd95.png",
         "width": 160,
         "height": 144
       }
@@ -1313,10 +1313,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 6.999999868639861e-07,
-      "runtimeSeconds": 25.5371533,
+      "startupSeconds": 1.3999999737279722e-06,
+      "runtimeSeconds": 25.56611620000001,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/ax6-rtc3test-3-gb-cgb-ff119bea.png",
+        "url": "screenshots/emmy/legacy-1797186215/ax6-rtc3test-3-gb-cgb-ff119bea.png",
         "width": 160,
         "height": 144
       }
@@ -1330,12 +1330,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "fail",
+      "status": "pass",
       "reason": null,
-      "startupSeconds": 6.999999868639861e-07,
-      "runtimeSeconds": 7.0047292000000425,
+      "startupSeconds": 8.000000661922968e-07,
+      "runtimeSeconds": 0.12363400000003821,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-add-sp-e-timing-gb-dmg-a2e530e4.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-add-sp-e-timing-gb-dmg-a2e530e4.png",
         "width": 160,
         "height": 144
       }
@@ -1349,12 +1349,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "fail",
+      "status": "pass",
       "reason": null,
-      "startupSeconds": 8.000000661922968e-07,
-      "runtimeSeconds": 7.053317499999935,
+      "startupSeconds": 6.000000212225132e-07,
+      "runtimeSeconds": 0.12102909999998701,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-bits-mem-oam-gb-dmg-0ed150b2.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-bits-mem-oam-gb-dmg-0ed150b2.png",
         "width": 160,
         "height": 144
       }
@@ -1370,10 +1370,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 6.999999868639861e-07,
-      "runtimeSeconds": 0.12357310000004418,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 0.12123180000003231,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-bits-reg-f-gb-dmg-44f3890a.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-bits-reg-f-gb-dmg-44f3890a.png",
         "width": 160,
         "height": 144
       }
@@ -1389,10 +1389,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 1.1000000768035534e-06,
-      "runtimeSeconds": 0.1267100999999684,
+      "startupSeconds": 1.0999999631167157e-06,
+      "runtimeSeconds": 0.12458589999994274,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-bits-unused-hwio-gs-gb-dmg-30860ad6.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-bits-unused-hwio-gs-gb-dmg-30860ad6.png",
         "width": 160,
         "height": 144
       }
@@ -1408,10 +1408,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 7.088429900000051,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 7.024559599999975,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-boot-div-dmgabcmgb-gb-dmg-f2165691.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-boot-div-dmgabcmgb-gb-dmg-f2165691.png",
         "width": 160,
         "height": 144
       }
@@ -1427,10 +1427,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.999999974752427e-07,
-      "runtimeSeconds": 7.070706900000005,
+      "startupSeconds": 1.2000000424450263e-06,
+      "runtimeSeconds": 7.103225800000018,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-boot-hwio-dmgabcmgb-gb-dmg-342e80c6.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-boot-hwio-dmgabcmgb-gb-dmg-342e80c6.png",
         "width": 160,
         "height": 144
       }
@@ -1444,12 +1444,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "fail",
+      "status": "pass",
       "reason": null,
       "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 7.065752699999962,
+      "runtimeSeconds": 0.11946610000006785,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-boot-regs-dmgabc-gb-dmg-9e623b30.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-boot-regs-dmgabc-gb-dmg-9e623b30.png",
         "width": 160,
         "height": 144
       }
@@ -1465,10 +1465,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 6.999999868639861e-07,
-      "runtimeSeconds": 0.11593489999995654,
+      "startupSeconds": 9.999999974752427e-07,
+      "runtimeSeconds": 0.12552719999996498,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-call-cc-timing-gb-dmg-fa9ca02c.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-call-cc-timing-gb-dmg-fa9ca02c.png",
         "width": 160,
         "height": 144
       }
@@ -1482,12 +1482,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "pass",
+      "status": "fail",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 0.1167812999999569,
+      "startupSeconds": 1.3000000080864993e-06,
+      "runtimeSeconds": 7.010064100000022,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-call-cc-timing2-gb-dmg-b792d341.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-call-cc-timing2-gb-dmg-b792d341.png",
         "width": 160,
         "height": 144
       }
@@ -1501,12 +1501,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "fail",
+      "status": "pass",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 7.031864699999915,
+      "startupSeconds": 1.2000000424450263e-06,
+      "runtimeSeconds": 0.12232219999998506,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-call-timing-gb-dmg-ac23c2da.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-call-timing-gb-dmg-ac23c2da.png",
         "width": 160,
         "height": 144
       }
@@ -1522,10 +1522,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 8.99999918146932e-07,
-      "runtimeSeconds": 0.11210119999998369,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 0.12035979999996016,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-call-timing2-gb-dmg-155ad496.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-call-timing2-gb-dmg-155ad496.png",
         "width": 160,
         "height": 144
       }
@@ -1539,12 +1539,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "fail",
+      "status": "pass",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 7.004441899999961,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 0.12110330000007252,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-div-timing-gb-dmg-aaad1d62.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-div-timing-gb-dmg-aaad1d62.png",
         "width": 160,
         "height": 144
       }
@@ -1560,10 +1560,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 7.07654940000009,
+      "startupSeconds": 9.999999974752427e-07,
+      "runtimeSeconds": 7.089730299999928,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-di-timing-gs-gb-dmg-909a5bc3.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-di-timing-gs-gb-dmg-909a5bc3.png",
         "width": 160,
         "height": 144
       }
@@ -1579,10 +1579,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 8.99999918146932e-07,
-      "runtimeSeconds": 0.11093879999998535,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 0.11876829999994243,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-ei-sequence-gb-dmg-5ebdd542.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-ei-sequence-gb-dmg-5ebdd542.png",
         "width": 160,
         "height": 144
       }
@@ -1596,12 +1596,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "pass",
+      "status": "fail",
       "reason": null,
-      "startupSeconds": 9.999999974752427e-07,
-      "runtimeSeconds": 0.11028509999994185,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 7.113374500000077,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-ei-timing-gb-dmg-cf34a2aa.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-ei-timing-gb-dmg-cf34a2aa.png",
         "width": 160,
         "height": 144
       }
@@ -1617,10 +1617,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 0.11268330000007154,
+      "startupSeconds": 8.99999918146932e-07,
+      "runtimeSeconds": 0.11989069999992807,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-halt-ime0-ei-gb-dmg-f1bd4bba.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-halt-ime0-ei-gb-dmg-f1bd4bba.png",
         "width": 160,
         "height": 144
       }
@@ -1636,10 +1636,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 1.0999999631167157e-06,
-      "runtimeSeconds": 0.12305490000005648,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 0.119957500000055,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-halt-ime0-nointr-timing-gb-dmg-cd224952.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-halt-ime0-nointr-timing-gb-dmg-cd224952.png",
         "width": 160,
         "height": 144
       }
@@ -1655,10 +1655,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.999999974752427e-07,
-      "runtimeSeconds": 0.11589449999996759,
+      "startupSeconds": 1.0999999631167157e-06,
+      "runtimeSeconds": 0.1204225999999835,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-halt-ime1-timing-gb-dmg-518a499c.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-halt-ime1-timing-gb-dmg-518a499c.png",
         "width": 160,
         "height": 144
       }
@@ -1674,10 +1674,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.999999974752427e-07,
-      "runtimeSeconds": 7.007425099999978,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 7.0582120999999916,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-halt-ime1-timing2-gs-gb-dmg-1cef7c39.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-halt-ime1-timing2-gs-gb-dmg-1cef7c39.png",
         "width": 160,
         "height": 144
       }
@@ -1693,10 +1693,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 1.1000000768035534e-06,
-      "runtimeSeconds": 0.11791789999995217,
+      "startupSeconds": 1.3999999737279722e-06,
+      "runtimeSeconds": 0.12092110000003231,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-if-ie-registers-gb-dmg-7fa01a0b.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-if-ie-registers-gb-dmg-7fa01a0b.png",
         "width": 160,
         "height": 144
       }
@@ -1710,12 +1710,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "fail",
+      "status": "pass",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 7.00328890000003,
+      "startupSeconds": 9.999999974752427e-07,
+      "runtimeSeconds": 0.23237699999992856,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-instr-daa-gb-dmg-f4c07657.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-instr-daa-gb-dmg-f4c07657.png",
         "width": 160,
         "height": 144
       }
@@ -1731,10 +1731,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 1.3000000080864993e-06,
-      "runtimeSeconds": 7.042122999999947,
+      "startupSeconds": 9.999999974752427e-07,
+      "runtimeSeconds": 7.0536988000000065,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-interrupts-ie-push-gb-dmg-cbac7df0.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-interrupts-ie-push-gb-dmg-cbac7df0.png",
         "width": 160,
         "height": 144
       }
@@ -1748,12 +1748,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "pass",
+      "status": "fail",
       "reason": null,
-      "startupSeconds": 6.999999868639861e-07,
-      "runtimeSeconds": 0.11106419999998707,
+      "startupSeconds": 8.000000661922968e-07,
+      "runtimeSeconds": 7.069829700000014,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-intr-timing-gb-dmg-751c15a5.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-intr-timing-gb-dmg-751c15a5.png",
         "width": 160,
         "height": 144
       }
@@ -1769,10 +1769,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 8.99999918146932e-07,
-      "runtimeSeconds": 0.11416780000001836,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 0.12080979999996089,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-jp-cc-timing-gb-dmg-44fc5de2.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-jp-cc-timing-gb-dmg-44fc5de2.png",
         "width": 160,
         "height": 144
       }
@@ -1788,10 +1788,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 0.10989110000002711,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 0.1284465999999611,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-jp-timing-gb-dmg-3ae9e8b0.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-jp-timing-gb-dmg-3ae9e8b0.png",
         "width": 160,
         "height": 144
       }
@@ -1807,10 +1807,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 0.11075470000002952,
+      "startupSeconds": 7.000001005508238e-07,
+      "runtimeSeconds": 0.12059940000006009,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-ld-hl-sp-e-timing-gb-dmg-52cce822.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-ld-hl-sp-e-timing-gb-dmg-52cce822.png",
         "width": 160,
         "height": 144
       }
@@ -1824,12 +1824,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "pass",
+      "status": "fail",
       "reason": null,
-      "startupSeconds": 8.000000661922968e-07,
-      "runtimeSeconds": 0.11211809999997513,
+      "startupSeconds": 8.99999918146932e-07,
+      "runtimeSeconds": 7.109436500000015,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-oam-dma-basic-gb-dmg-3a9f8c15.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-oam-dma-basic-gb-dmg-3a9f8c15.png",
         "width": 160,
         "height": 144
       }
@@ -1846,9 +1846,9 @@
       "status": "pass",
       "reason": null,
       "startupSeconds": 8.000000661922968e-07,
-      "runtimeSeconds": 0.12317159999997784,
+      "runtimeSeconds": 0.11976800000002186,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-oam-dma-reg-read-gb-dmg-4900f1f3.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-oam-dma-reg-read-gb-dmg-4900f1f3.png",
         "width": 160,
         "height": 144
       }
@@ -1864,10 +1864,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 5.000000555810402e-07,
-      "runtimeSeconds": 7.017563300000006,
+      "startupSeconds": 8.99999918146932e-07,
+      "runtimeSeconds": 7.001071400000001,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-oam-dma-sources-gs-gb-dmg-5074f6c9.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-oam-dma-sources-gs-gb-dmg-5074f6c9.png",
         "width": 160,
         "height": 144
       }
@@ -1881,12 +1881,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "fail",
+      "status": "pass",
       "reason": null,
-      "startupSeconds": 8.000000661922968e-07,
-      "runtimeSeconds": 7.020184099999938,
+      "startupSeconds": 1.0999999631167157e-06,
+      "runtimeSeconds": 0.12659640000003947,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-oam-dma-restart-gb-dmg-a47d1dfa.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-oam-dma-restart-gb-dmg-a47d1dfa.png",
         "width": 160,
         "height": 144
       }
@@ -1902,10 +1902,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 8.000000661922968e-07,
-      "runtimeSeconds": 0.11152960000003986,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 0.11978410000006079,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-oam-dma-start-gb-dmg-b7ed9f09.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-oam-dma-start-gb-dmg-b7ed9f09.png",
         "width": 160,
         "height": 144
       }
@@ -1921,10 +1921,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 8.000000661922968e-07,
-      "runtimeSeconds": 0.11087880000002315,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 0.12469799999996667,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-oam-dma-timing-gb-dmg-0e573056.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-oam-dma-timing-gb-dmg-0e573056.png",
         "width": 160,
         "height": 144
       }
@@ -1940,10 +1940,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 1.2000000424450263e-06,
-      "runtimeSeconds": 0.1099907999999914,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 0.12002609999990455,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-pop-timing-gb-dmg-ce1bbc67.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-pop-timing-gb-dmg-ce1bbc67.png",
         "width": 160,
         "height": 144
       }
@@ -1959,10 +1959,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 7.077232200000026,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 7.09038929999997,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-ppu-hblank-ly-scx-timing-gs-gb-dmg-05e4e6ce.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-ppu-hblank-ly-scx-timing-gs-gb-dmg-05e4e6ce.png",
         "width": 160,
         "height": 144
       }
@@ -1978,10 +1978,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.000000661922968e-07,
-      "runtimeSeconds": 7.0480837000000065,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 7.090983100000017,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-ppu-intr-1-2-timing-gs-gb-dmg-f0241de3.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-ppu-intr-1-2-timing-gs-gb-dmg-f0241de3.png",
         "width": 160,
         "height": 144
       }
@@ -1997,10 +1997,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 1.2000000424450263e-06,
-      "runtimeSeconds": 7.025498700000071,
+      "startupSeconds": 9.999999974752427e-07,
+      "runtimeSeconds": 7.098686599999951,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-ppu-intr-2-0-timing-gb-dmg-4e7b1d8c.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-ppu-intr-2-0-timing-gb-dmg-4e7b1d8c.png",
         "width": 160,
         "height": 144
       }
@@ -2017,9 +2017,9 @@
       "status": "fail",
       "reason": null,
       "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 7.032589999999914,
+      "runtimeSeconds": 7.017305599999986,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-ppu-intr-2-mode0-timing-gb-dmg-494323d6.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-ppu-intr-2-mode0-timing-gb-dmg-494323d6.png",
         "width": 160,
         "height": 144
       }
@@ -2035,10 +2035,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 11.01199900000006,
+      "startupSeconds": 6.999999868639861e-07,
+      "runtimeSeconds": 11.08457420000002,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-ppu-intr-2-mode0-timing-sprites-gb-dmg-e9daeba9.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-ppu-intr-2-mode0-timing-sprites-gb-dmg-e9daeba9.png",
         "width": 160,
         "height": 144
       }
@@ -2054,10 +2054,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.000000661922968e-07,
-      "runtimeSeconds": 7.01205959999993,
+      "startupSeconds": 1.2000000424450263e-06,
+      "runtimeSeconds": 7.05991640000002,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-ppu-intr-2-mode3-timing-gb-dmg-07b8cb40.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-ppu-intr-2-mode3-timing-gb-dmg-07b8cb40.png",
         "width": 160,
         "height": 144
       }
@@ -2073,10 +2073,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.99999918146932e-07,
-      "runtimeSeconds": 7.042241800000056,
+      "startupSeconds": 6.000000212225132e-07,
+      "runtimeSeconds": 7.060953400000017,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-ppu-intr-2-oam-ok-timing-gb-dmg-56282d1b.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-ppu-intr-2-oam-ok-timing-gb-dmg-56282d1b.png",
         "width": 160,
         "height": 144
       }
@@ -2092,10 +2092,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 1.2000000424450263e-06,
-      "runtimeSeconds": 7.025665000000004,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 7.0772724999999355,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-ppu-lcdon-timing-gs-gb-dmg-8505214e.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-ppu-lcdon-timing-gs-gb-dmg-8505214e.png",
         "width": 160,
         "height": 144
       }
@@ -2111,10 +2111,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 6.000000212225132e-07,
-      "runtimeSeconds": 7.57883680000009,
+      "startupSeconds": 8.000001798791345e-07,
+      "runtimeSeconds": 7.524159900000086,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-ppu-lcdon-write-timing-gs-gb-dmg-f79fbd79.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-ppu-lcdon-write-timing-gs-gb-dmg-f79fbd79.png",
         "width": 160,
         "height": 144
       }
@@ -2128,12 +2128,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "fail",
+      "status": "pass",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 7.004041500000085,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 0.11937360000001718,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-ppu-stat-irq-blocking-gb-dmg-264b995e.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-ppu-stat-irq-blocking-gb-dmg-264b995e.png",
         "width": 160,
         "height": 144
       }
@@ -2149,10 +2149,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 0.11578209999993305,
+      "startupSeconds": 1.300000121773337e-06,
+      "runtimeSeconds": 0.11939920000008897,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-ppu-stat-lyc-onoff-gb-dmg-7bc03421.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-ppu-stat-lyc-onoff-gb-dmg-7bc03421.png",
         "width": 160,
         "height": 144
       }
@@ -2168,10 +2168,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 0.22182709999992767,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 0.25033440000015617,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-ppu-vblank-stat-intr-gs-gb-dmg-480f42b9.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-ppu-vblank-stat-intr-gs-gb-dmg-480f42b9.png",
         "width": 160,
         "height": 144
       }
@@ -2185,12 +2185,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "pass",
+      "status": "fail",
       "reason": null,
-      "startupSeconds": 9.999999974752427e-07,
-      "runtimeSeconds": 0.10999609999998938,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 7.0475148000000445,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-push-timing-gb-dmg-710b9556.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-push-timing-gb-dmg-710b9556.png",
         "width": 160,
         "height": 144
       }
@@ -2206,10 +2206,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 8.000000661922968e-07,
-      "runtimeSeconds": 0.11146719999999277,
+      "startupSeconds": 6.000000212225132e-07,
+      "runtimeSeconds": 0.11991370000009738,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-rapid-di-ei-gb-dmg-4084bb73.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-rapid-di-ei-gb-dmg-4084bb73.png",
         "width": 160,
         "height": 144
       }
@@ -2225,10 +2225,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 1.0999999631167157e-06,
-      "runtimeSeconds": 0.11632879999990564,
+      "startupSeconds": 8.999998044600943e-07,
+      "runtimeSeconds": 0.11507370000003903,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-reti-intr-timing-gb-dmg-2f8b895c.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-reti-intr-timing-gb-dmg-2f8b895c.png",
         "width": 160,
         "height": 144
       }
@@ -2244,10 +2244,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 5.000000555810402e-07,
-      "runtimeSeconds": 0.12194539999995868,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 0.12866489999987607,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-reti-timing-gb-dmg-ec787688.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-reti-timing-gb-dmg-ec787688.png",
         "width": 160,
         "height": 144
       }
@@ -2263,10 +2263,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 0.11397379999993973,
+      "startupSeconds": 6.999998731771484e-07,
+      "runtimeSeconds": 0.11858869999991839,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-ret-cc-timing-gb-dmg-c6dae4bb.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-ret-cc-timing-gb-dmg-c6dae4bb.png",
         "width": 160,
         "height": 144
       }
@@ -2283,9 +2283,9 @@
       "status": "pass",
       "reason": null,
       "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 0.1170706999999993,
+      "runtimeSeconds": 0.11893400000008114,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-ret-timing-gb-dmg-e73ee096.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-ret-timing-gb-dmg-e73ee096.png",
         "width": 160,
         "height": 144
       }
@@ -2299,12 +2299,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "fail",
+      "status": "pass",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 7.0019821000000775,
+      "startupSeconds": 1.100000190490391e-06,
+      "runtimeSeconds": 0.1192098999999871,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-rst-timing-gb-dmg-ceee4af4.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-rst-timing-gb-dmg-ceee4af4.png",
         "width": 160,
         "height": 144
       }
@@ -2321,9 +2321,9 @@
       "status": "fail",
       "reason": null,
       "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 7.01317419999998,
+      "runtimeSeconds": 7.04185009999992,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-serial-boot-sclk-align-dmgabcmgb-gb-dmg-45c85de9.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-serial-boot-sclk-align-dmgabcmgb-gb-dmg-45c85de9.png",
         "width": 160,
         "height": 144
       }
@@ -2339,10 +2339,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 0.33546849999993356,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 0.3586373000000549,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-timer-div-write-gb-dmg-fe22c522.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-timer-div-write-gb-dmg-fe22c522.png",
         "width": 160,
         "height": 144
       }
@@ -2358,10 +2358,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.000000661922968e-07,
-      "runtimeSeconds": 7.015873300000067,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 7.071380600000111,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-timer-rapid-toggle-gb-dmg-0843c009.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-timer-rapid-toggle-gb-dmg-0843c009.png",
         "width": 160,
         "height": 144
       }
@@ -2377,10 +2377,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 0.11180339999998523,
+      "startupSeconds": 6.000000212225132e-07,
+      "runtimeSeconds": 0.12042459999997845,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-timer-tim00-gb-dmg-2b8833ad.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-timer-tim00-gb-dmg-2b8833ad.png",
         "width": 160,
         "height": 144
       }
@@ -2397,9 +2397,9 @@
       "status": "pass",
       "reason": null,
       "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 0.11656900000002679,
+      "runtimeSeconds": 0.11959799999999632,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-timer-tim00-div-trigger-gb-dmg-c8b5f243.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-timer-tim00-div-trigger-gb-dmg-c8b5f243.png",
         "width": 160,
         "height": 144
       }
@@ -2415,10 +2415,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.999999974752427e-07,
-      "runtimeSeconds": 0.1157568999999512,
+      "startupSeconds": 1.2999998943996616e-06,
+      "runtimeSeconds": 0.1187640000000556,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-timer-tim01-gb-dmg-f495fe5e.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-timer-tim01-gb-dmg-f495fe5e.png",
         "width": 160,
         "height": 144
       }
@@ -2435,9 +2435,9 @@
       "status": "pass",
       "reason": null,
       "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 0.1099236000000019,
+      "runtimeSeconds": 0.12000979999993433,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-timer-tim01-div-trigger-gb-dmg-a64d59b3.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-timer-tim01-div-trigger-gb-dmg-a64d59b3.png",
         "width": 160,
         "height": 144
       }
@@ -2451,12 +2451,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "pass",
+      "status": "fail",
       "reason": null,
-      "startupSeconds": 1.0999999631167157e-06,
-      "runtimeSeconds": 0.11409550000007584,
+      "startupSeconds": 1.0000001111620804e-06,
+      "runtimeSeconds": 7.069273600000088,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-timer-tim10-gb-dmg-fb4191da.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-timer-tim10-gb-dmg-fb4191da.png",
         "width": 160,
         "height": 144
       }
@@ -2472,10 +2472,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 0.11159640000005311,
+      "startupSeconds": 7.000001005508238e-07,
+      "runtimeSeconds": 0.11988070000006701,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-timer-tim10-div-trigger-gb-dmg-da0af375.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-timer-tim10-div-trigger-gb-dmg-da0af375.png",
         "width": 160,
         "height": 144
       }
@@ -2491,10 +2491,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 8.99999918146932e-07,
-      "runtimeSeconds": 0.11706300000003012,
+      "startupSeconds": 6.000000212225132e-07,
+      "runtimeSeconds": 0.11987160000012409,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-timer-tim11-gb-dmg-beb24be1.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-timer-tim11-gb-dmg-beb24be1.png",
         "width": 160,
         "height": 144
       }
@@ -2511,9 +2511,9 @@
       "status": "pass",
       "reason": null,
       "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 0.11698100000000977,
+      "runtimeSeconds": 0.11991990000001351,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-timer-tim11-div-trigger-gb-dmg-8556ea9c.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-timer-tim11-div-trigger-gb-dmg-8556ea9c.png",
         "width": 160,
         "height": 144
       }
@@ -2529,10 +2529,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 8.99999918146932e-07,
-      "runtimeSeconds": 0.11082709999993767,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 0.11913430000004155,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-timer-tima-reload-gb-dmg-8b65a601.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-timer-tima-reload-gb-dmg-8b65a601.png",
         "width": 160,
         "height": 144
       }
@@ -2548,10 +2548,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.999999974752427e-07,
-      "runtimeSeconds": 7.072398900000053,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 7.082623300000023,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-timer-tima-write-reloading-gb-dmg-4904e31b.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-timer-tima-write-reloading-gb-dmg-4904e31b.png",
         "width": 160,
         "height": 144
       }
@@ -2567,10 +2567,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.000000661922968e-07,
-      "runtimeSeconds": 7.061701800000037,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 7.035095299999966,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-acceptance-timer-tma-write-reloading-gb-dmg-0d6b2680.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-acceptance-timer-tma-write-reloading-gb-dmg-0d6b2680.png",
         "width": 160,
         "height": 144
       }
@@ -2586,10 +2586,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 1.0965294999999742,
+      "startupSeconds": 8.000001798791345e-07,
+      "runtimeSeconds": 1.1087714000000233,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc1-bits-bank1-gb-dmg-d4779942.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc1-bits-bank1-gb-dmg-d4779942.png",
         "width": 160,
         "height": 144
       }
@@ -2605,10 +2605,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.999999974752427e-07,
-      "runtimeSeconds": 1.1056411999999227,
+      "startupSeconds": 6.000000212225132e-07,
+      "runtimeSeconds": 1.0991007000000081,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc1-bits-bank2-gb-dmg-ad4d785a.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc1-bits-bank2-gb-dmg-ad4d785a.png",
         "width": 160,
         "height": 144
       }
@@ -2624,10 +2624,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 1.1091988000000583,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 1.1168190999999297,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc1-bits-mode-gb-dmg-39790683.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc1-bits-mode-gb-dmg-39790683.png",
         "width": 160,
         "height": 144
       }
@@ -2643,10 +2643,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 2.085661200000004,
+      "startupSeconds": 6.999998731771484e-07,
+      "runtimeSeconds": 2.161293300000125,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc1-bits-ramg-gb-dmg-8b7f2c6e.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc1-bits-ramg-gb-dmg-8b7f2c6e.png",
         "width": 160,
         "height": 144
       }
@@ -2662,10 +2662,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 6.000000212225132e-07,
-      "runtimeSeconds": 6.51747499999999,
+      "startupSeconds": 1.0999999631167157e-06,
+      "runtimeSeconds": 6.590003700000125,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc1-multicart-rom-8mb-gb-dmg-2a8c180d.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc1-multicart-rom-8mb-gb-dmg-2a8c180d.png",
         "width": 160,
         "height": 144
       }
@@ -2682,9 +2682,9 @@
       "status": "pass",
       "reason": null,
       "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 0.4495238999999174,
+      "runtimeSeconds": 0.4752173000001676,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc1-ram-256kb-gb-dmg-4f19a03b.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc1-ram-256kb-gb-dmg-4f19a03b.png",
         "width": 160,
         "height": 144
       }
@@ -2698,12 +2698,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "fail",
+      "status": "pass",
       "reason": null,
-      "startupSeconds": 6.999999868639861e-07,
-      "runtimeSeconds": 7.014992099999972,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 0.48614120000002004,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc1-ram-64kb-gb-dmg-e6a8f87c.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc1-ram-64kb-gb-dmg-e6a8f87c.png",
         "width": 160,
         "height": 144
       }
@@ -2719,10 +2719,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 1.1999999287581886e-06,
-      "runtimeSeconds": 0.11067290000005414,
+      "startupSeconds": 6.999998731771484e-07,
+      "runtimeSeconds": 0.12310150000007525,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc1-rom-16mb-gb-dmg-ea133176.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc1-rom-16mb-gb-dmg-ea133176.png",
         "width": 160,
         "height": 144
       }
@@ -2738,10 +2738,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 6.999999868639861e-07,
-      "runtimeSeconds": 0.11590330000001359,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 0.12128580000012334,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc1-rom-1mb-gb-dmg-4ab29126.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc1-rom-1mb-gb-dmg-4ab29126.png",
         "width": 160,
         "height": 144
       }
@@ -2757,10 +2757,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 8.000000661922968e-07,
-      "runtimeSeconds": 0.10995900000000347,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 0.12143839999998818,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc1-rom-2mb-gb-dmg-b335b204.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc1-rom-2mb-gb-dmg-b335b204.png",
         "width": 160,
         "height": 144
       }
@@ -2776,10 +2776,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 8.99999918146932e-07,
-      "runtimeSeconds": 0.11514440000007653,
+      "startupSeconds": 6.000000212225132e-07,
+      "runtimeSeconds": 0.12309940000000097,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc1-rom-4mb-gb-dmg-012aacea.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc1-rom-4mb-gb-dmg-012aacea.png",
         "width": 160,
         "height": 144
       }
@@ -2795,10 +2795,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.999999974752427e-07,
-      "runtimeSeconds": 0.11517109999999775,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 0.11832829999980277,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc1-rom-512kb-gb-dmg-f61866d0.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc1-rom-512kb-gb-dmg-f61866d0.png",
         "width": 160,
         "height": 144
       }
@@ -2814,10 +2814,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 0.11373620000006213,
+      "startupSeconds": 4.999999418942025e-07,
+      "runtimeSeconds": 0.12076060000003963,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc1-rom-8mb-gb-dmg-4a58da3c.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc1-rom-8mb-gb-dmg-4a58da3c.png",
         "width": 160,
         "height": 144
       }
@@ -2833,10 +2833,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 1.6999999843392288e-06,
-      "runtimeSeconds": 2.2095515999999407,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 2.192256400000133,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc2-bits-ramg-gb-dmg-d40e6933.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc2-bits-ramg-gb-dmg-d40e6933.png",
         "width": 160,
         "height": 144
       }
@@ -2850,12 +2850,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "pass",
+      "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 1.2116684999999734,
+      "startupSeconds": 7.000001005508238e-07,
+      "runtimeSeconds": 9.53887769999983,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc2-bits-romb-gb-dmg-8042ce4a.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc2-bits-romb-gb-dmg-8042ce4a.png",
         "width": 160,
         "height": 144
       }
@@ -2871,10 +2871,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 1.2999998943996616e-06,
-      "runtimeSeconds": 1.1039696999999933,
+      "startupSeconds": 1.0999999631167157e-06,
+      "runtimeSeconds": 1.1034740999998576,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc2-bits-unused-gb-dmg-b0f22d36.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc2-bits-unused-gb-dmg-b0f22d36.png",
         "width": 160,
         "height": 144
       }
@@ -2890,10 +2890,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 8.000000661922968e-07,
-      "runtimeSeconds": 0.2207303000000138,
+      "startupSeconds": 1.0999999631167157e-06,
+      "runtimeSeconds": 0.23738269999989825,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc2-ram-gb-dmg-c8cb9a3f.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc2-ram-gb-dmg-c8cb9a3f.png",
         "width": 160,
         "height": 144
       }
@@ -2907,12 +2907,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "pass",
+      "status": "fail",
       "reason": null,
-      "startupSeconds": 6.999999868639861e-07,
-      "runtimeSeconds": 0.11591180000004897,
+      "startupSeconds": 1.5999999050109182e-06,
+      "runtimeSeconds": 7.063507900000104,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc2-rom-1mb-gb-dmg-38a66bb1.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc2-rom-1mb-gb-dmg-38a66bb1.png",
         "width": 160,
         "height": 144
       }
@@ -2926,12 +2926,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "pass",
+      "status": "fail",
       "reason": null,
-      "startupSeconds": 8.99999918146932e-07,
-      "runtimeSeconds": 0.11556630000006862,
+      "startupSeconds": 6.000000212225132e-07,
+      "runtimeSeconds": 7.064758400000073,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc2-rom-2mb-gb-dmg-8c4129d6.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc2-rom-2mb-gb-dmg-8c4129d6.png",
         "width": 160,
         "height": 144
       }
@@ -2947,10 +2947,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 1.1000000768035534e-06,
-      "runtimeSeconds": 0.11532469999997375,
+      "startupSeconds": 4.999999418942025e-07,
+      "runtimeSeconds": 0.11444879999999102,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc2-rom-512kb-gb-dmg-75f74a5d.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc2-rom-512kb-gb-dmg-75f74a5d.png",
         "width": 160,
         "height": 144
       }
@@ -2966,10 +2966,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 1.0999999631167157e-06,
-      "runtimeSeconds": 0.11481939999998758,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 0.12253489999989142,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc5-rom-16mb-gb-dmg-8d45404f.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc5-rom-16mb-gb-dmg-8d45404f.png",
         "width": 160,
         "height": 144
       }
@@ -2983,12 +2983,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "pass",
+      "status": "fail",
       "reason": null,
-      "startupSeconds": 1.0999999631167157e-06,
-      "runtimeSeconds": 0.11025130000007266,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 7.036995299999944,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc5-rom-1mb-gb-dmg-5cacf3a9.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc5-rom-1mb-gb-dmg-5cacf3a9.png",
         "width": 160,
         "height": 144
       }
@@ -3004,10 +3004,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 6.000000212225132e-07,
-      "runtimeSeconds": 0.11318139999991672,
+      "startupSeconds": 6.999998731771484e-07,
+      "runtimeSeconds": 0.1185273999999481,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc5-rom-2mb-gb-dmg-2e2aca69.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc5-rom-2mb-gb-dmg-2e2aca69.png",
         "width": 160,
         "height": 144
       }
@@ -3023,10 +3023,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 0.12168029999997998,
+      "startupSeconds": 9.99999883788405e-07,
+      "runtimeSeconds": 0.12013529999990169,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc5-rom-32mb-gb-dmg-ace23259.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc5-rom-32mb-gb-dmg-ace23259.png",
         "width": 160,
         "height": 144
       }
@@ -3042,10 +3042,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 6.999999868639861e-07,
-      "runtimeSeconds": 0.11450489999992897,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 0.1134574000000157,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc5-rom-4mb-gb-dmg-180a2f1a.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc5-rom-4mb-gb-dmg-180a2f1a.png",
         "width": 160,
         "height": 144
       }
@@ -3059,12 +3059,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "pass",
+      "status": "fail",
       "reason": null,
-      "startupSeconds": 8.99999918146932e-07,
-      "runtimeSeconds": 0.1096976999999697,
+      "startupSeconds": 1.2000000424450263e-06,
+      "runtimeSeconds": 7.061659100000043,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc5-rom-512kb-gb-dmg-32e195d5.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc5-rom-512kb-gb-dmg-32e195d5.png",
         "width": 160,
         "height": 144
       }
@@ -3081,9 +3081,9 @@
       "status": "pass",
       "reason": null,
       "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 0.12426119999997809,
+      "runtimeSeconds": 0.12579460000006293,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc5-rom-64mb-gb-dmg-e6ab18f6.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc5-rom-64mb-gb-dmg-e6ab18f6.png",
         "width": 160,
         "height": 144
       }
@@ -3099,10 +3099,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 1.0999999631167157e-06,
-      "runtimeSeconds": 0.1127896000000419,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 0.1276297000001705,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-emulator-only-mbc5-rom-8mb-gb-dmg-f19d2327.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-emulator-only-mbc5-rom-8mb-gb-dmg-f19d2327.png",
         "width": 160,
         "height": 144
       }
@@ -3116,12 +3116,12 @@
       "system": "dmg",
       "description": null,
       "sourceUrl": null,
-      "status": "pass",
+      "status": "fail",
       "reason": null,
-      "startupSeconds": 6.999999868639861e-07,
-      "runtimeSeconds": 0.12326100000007045,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 7.052406699999892,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-manual-only-sprite-priority-gb-dmg-e44061f7.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-manual-only-sprite-priority-gb-dmg-e44061f7.png",
         "width": 160,
         "height": 144
       }
@@ -3137,10 +3137,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.000000661922968e-07,
-      "runtimeSeconds": 7.058155800000009,
+      "startupSeconds": 7.000001005508238e-07,
+      "runtimeSeconds": 7.09944900000005,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-misc-boot-div-cgbabcde-gb-cgb-4718e3a1.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-misc-boot-div-cgbabcde-gb-cgb-4718e3a1.png",
         "width": 160,
         "height": 144
       }
@@ -3156,10 +3156,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 7.072224000000006,
+      "startupSeconds": 9.99999883788405e-07,
+      "runtimeSeconds": 7.08152710000013,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mooneye-misc-boot-regs-cgb-gb-cgb-e3f63362.png",
+        "url": "screenshots/emmy/legacy-1797186215/mooneye-misc-boot-regs-cgb-gb-cgb-e3f63362.png",
         "width": 160,
         "height": 144
       }
@@ -3385,10 +3385,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.99999918146932e-07,
-      "runtimeSeconds": 7.007172399999945,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 7.037498999999798,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/samesuite-apu-channel-1-channel-1-sweep-restart-2-gb-cgb-0fc030b8.png",
+        "url": "screenshots/emmy/legacy-1797186215/samesuite-apu-channel-1-channel-1-sweep-restart-2-gb-cgb-0fc030b8.png",
         "width": 160,
         "height": 144
       }
@@ -3809,10 +3809,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 1.1999999287581886e-06,
-      "runtimeSeconds": 7.105506300000002,
+      "startupSeconds": 6.000000212225132e-07,
+      "runtimeSeconds": 7.123160400000188,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/samesuite-apu-channel-3-channel-3-wave-ram-locked-write-gb-cgb-5ffed63a.png",
+        "url": "screenshots/emmy/legacy-1797186215/samesuite-apu-channel-3-channel-3-wave-ram-locked-write-gb-cgb-5ffed63a.png",
         "width": 160,
         "height": 144
       }
@@ -4038,10 +4038,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 8.99999918146932e-07,
-      "runtimeSeconds": 7.062970500000006,
+      "startupSeconds": 1.0000001111620804e-06,
+      "runtimeSeconds": 7.041799200000014,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/samesuite-apu-div-write-trigger-gb-cgb-77b0b72f.png",
+        "url": "screenshots/emmy/legacy-1797186215/samesuite-apu-div-write-trigger-gb-cgb-77b0b72f.png",
         "width": 160,
         "height": 144
       }
@@ -4057,10 +4057,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.999999974752427e-07,
-      "runtimeSeconds": 7.034149599999978,
+      "startupSeconds": 7.000001005508238e-07,
+      "runtimeSeconds": 7.018576800000119,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/samesuite-apu-div-write-trigger-10-gb-cgb-5d7be77f.png",
+        "url": "screenshots/emmy/legacy-1797186215/samesuite-apu-div-write-trigger-10-gb-cgb-5d7be77f.png",
         "width": 160,
         "height": 144
       }
@@ -4106,10 +4106,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 0.11121830000001864,
+      "startupSeconds": 1.300000121773337e-06,
+      "runtimeSeconds": 0.13004360000013548,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/samesuite-dma-gbc-dma-cont-gb-cgb-691bcf96.png",
+        "url": "screenshots/emmy/legacy-1797186215/samesuite-dma-gbc-dma-cont-gb-cgb-691bcf96.png",
         "width": 160,
         "height": 144
       }
@@ -4125,10 +4125,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 7.048810399999979,
+      "startupSeconds": 8.000001798791345e-07,
+      "runtimeSeconds": 7.039111400000138,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/samesuite-dma-gdma-addr-mask-gb-cgb-5b964b62.png",
+        "url": "screenshots/emmy/legacy-1797186215/samesuite-dma-gdma-addr-mask-gb-cgb-5b964b62.png",
         "width": 160,
         "height": 144
       }
@@ -4144,10 +4144,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 7.003611299999989,
+      "startupSeconds": 1.5999999050109182e-06,
+      "runtimeSeconds": 7.064228100000037,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/samesuite-dma-hdma-lcd-off-gb-cgb-a3b41999.png",
+        "url": "screenshots/emmy/legacy-1797186215/samesuite-dma-hdma-lcd-off-gb-cgb-a3b41999.png",
         "width": 160,
         "height": 144
       }
@@ -4163,10 +4163,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 7.09668170000009,
+      "startupSeconds": 8.999998044600943e-07,
+      "runtimeSeconds": 7.088031600000022,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/samesuite-dma-hdma-mode0-gb-cgb-000cea33.png",
+        "url": "screenshots/emmy/legacy-1797186215/samesuite-dma-hdma-mode0-gb-cgb-000cea33.png",
         "width": 160,
         "height": 144
       }
@@ -4182,10 +4182,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 9.999999974752427e-07,
-      "runtimeSeconds": 0.11045209999997496,
+      "startupSeconds": 6.999998731771484e-07,
+      "runtimeSeconds": 0.11874600000010105,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/samesuite-ppu-blocking-bgpi-increase-gb-cgb-08d7fc75.png",
+        "url": "screenshots/emmy/legacy-1797186215/samesuite-ppu-blocking-bgpi-increase-gb-cgb-08d7fc75.png",
         "width": 160,
         "height": 144
       }
@@ -4231,10 +4231,10 @@
       "sourceUrl": "https://github.com/Ashiepaws/BullyGB",
       "status": "fail",
       "reason": null,
-      "startupSeconds": 1.1000000768035534e-06,
-      "runtimeSeconds": 6.03342449999991,
+      "startupSeconds": 1.0999999631167157e-06,
+      "runtimeSeconds": 6.110738600000104,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/ashiepaws-bully-gb-dmg-dmg-fc52bff4.png",
+        "url": "screenshots/emmy/legacy-1797186215/ashiepaws-bully-gb-dmg-dmg-fc52bff4.png",
         "width": 160,
         "height": 144
       }
@@ -4250,10 +4250,10 @@
       "sourceUrl": "https://github.com/Ashiepaws/BullyGB",
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.999999974752427e-07,
-      "runtimeSeconds": 6.07806149999999,
+      "startupSeconds": 1.2999998943996616e-06,
+      "runtimeSeconds": 6.097344099999873,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/ashiepaws-bully-gb-gbc-cgb-aca14ea5.png",
+        "url": "screenshots/emmy/legacy-1797186215/ashiepaws-bully-gb-gbc-cgb-aca14ea5.png",
         "width": 160,
         "height": 144
       }
@@ -4269,10 +4269,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 1.0999999631167157e-06,
-      "runtimeSeconds": 6.057447599999932,
+      "startupSeconds": 5.000001692678779e-07,
+      "runtimeSeconds": 6.084974500000044,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/ashiepaws-strikethrough-gb-dmg-60dd4d99.png",
+        "url": "screenshots/emmy/legacy-1797186215/ashiepaws-strikethrough-gb-dmg-60dd4d99.png",
         "width": 160,
         "height": 144
       }
@@ -4288,10 +4288,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 6.000000212225132e-07,
-      "runtimeSeconds": 6.105130600000052,
+      "startupSeconds": 7.000001005508238e-07,
+      "runtimeSeconds": 6.02165889999992,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/cpp-rtc-invalid-banks-test-gb-dmg-7abf0945.png",
+        "url": "screenshots/emmy/legacy-1797186215/cpp-rtc-invalid-banks-test-gb-dmg-7abf0945.png",
         "width": 160,
         "height": 144
       }
@@ -4307,10 +4307,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 1.500000053056283e-06,
-      "runtimeSeconds": 6.055724000000055,
+      "startupSeconds": 8.999998044600943e-07,
+      "runtimeSeconds": 6.1090544999999565,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/cpp-latch-rtc-test-gb-dmg-3307b249.png",
+        "url": "screenshots/emmy/legacy-1797186215/cpp-latch-rtc-test-gb-dmg-3307b249.png",
         "width": 160,
         "height": 144
       }
@@ -4326,10 +4326,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 1.0000001111620804e-06,
-      "runtimeSeconds": 0.11005810000006022,
+      "startupSeconds": 6.000000212225132e-07,
+      "runtimeSeconds": 0.12139830000000984,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/cpp-ramg-mbc3-test-gb-dmg-c4a5ad08.png",
+        "url": "screenshots/emmy/legacy-1797186215/cpp-ramg-mbc3-test-gb-dmg-c4a5ad08.png",
         "width": 160,
         "height": 144
       }
@@ -4360,10 +4360,10 @@
       "sourceUrl": null,
       "status": "pass",
       "reason": null,
-      "startupSeconds": 8.000001798791345e-07,
-      "runtimeSeconds": 0.1259244000000308,
+      "startupSeconds": 1.3999999737279722e-06,
+      "runtimeSeconds": 0.12366070000007312,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m2-win-en-toggle-gb-dmg-dmg-49d7cd7c.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m2-win-en-toggle-gb-dmg-dmg-49d7cd7c.png",
         "width": 160,
         "height": 144
       }
@@ -4379,10 +4379,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 6.018631500000083,
+      "startupSeconds": 7.000001005508238e-07,
+      "runtimeSeconds": 6.064167300000008,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-bgp-change-gb-dmg-dmg-4ce20d7f.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-bgp-change-gb-dmg-dmg-4ce20d7f.png",
         "width": 160,
         "height": 144
       }
@@ -4398,10 +4398,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.99999883788405e-07,
-      "runtimeSeconds": 6.048094999999876,
+      "startupSeconds": 6.000000212225132e-07,
+      "runtimeSeconds": 6.106613599999946,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-bgp-change-sprites-gb-dmg-dmg-e41b5168.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-bgp-change-sprites-gb-dmg-dmg-e41b5168.png",
         "width": 160,
         "height": 144
       }
@@ -4417,10 +4417,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 1.0999999631167157e-06,
-      "runtimeSeconds": 6.088956099999905,
+      "startupSeconds": 8.999998044600943e-07,
+      "runtimeSeconds": 6.0945884999998725,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-lcdc-bg-en-change-gb-dmg-dmg-266fe81d.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-lcdc-bg-en-change-gb-dmg-dmg-266fe81d.png",
         "width": 160,
         "height": 144
       }
@@ -4436,10 +4436,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 6.063410299999987,
+      "startupSeconds": 8.000001798791345e-07,
+      "runtimeSeconds": 6.009390100000019,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-lcdc-bg-map-change-gb-dmg-dmg-91f40501.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-lcdc-bg-map-change-gb-dmg-dmg-91f40501.png",
         "width": 160,
         "height": 144
       }
@@ -4455,10 +4455,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 6.044007100000044,
+      "startupSeconds": 8.000001798791345e-07,
+      "runtimeSeconds": 6.050199600000042,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-lcdc-obj-en-change-gb-dmg-dmg-277b5edf.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-lcdc-obj-en-change-gb-dmg-dmg-277b5edf.png",
         "width": 160,
         "height": 144
       }
@@ -4474,10 +4474,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 6.018647099999953,
+      "startupSeconds": 1.0000001111620804e-06,
+      "runtimeSeconds": 6.0122970999998415,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-lcdc-obj-en-change-variant-gb-dmg-dmg-88dd6675.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-lcdc-obj-en-change-variant-gb-dmg-dmg-88dd6675.png",
         "width": 160,
         "height": 144
       }
@@ -4493,10 +4493,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 1.0999999631167157e-06,
-      "runtimeSeconds": 6.0768395999998575,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 6.016815400000041,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-lcdc-obj-size-change-gb-dmg-dmg-1a0cdefe.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-lcdc-obj-size-change-gb-dmg-dmg-1a0cdefe.png",
         "width": 160,
         "height": 144
       }
@@ -4513,9 +4513,9 @@
       "status": "fail",
       "reason": null,
       "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 6.043953699999975,
+      "runtimeSeconds": 6.032829100000072,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-lcdc-obj-size-change-scx-gb-dmg-dmg-c1b9b99e.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-lcdc-obj-size-change-scx-gb-dmg-dmg-c1b9b99e.png",
         "width": 160,
         "height": 144
       }
@@ -4531,10 +4531,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 6.045843500000046,
+      "startupSeconds": 6.999998731771484e-07,
+      "runtimeSeconds": 6.083194400000139,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-lcdc-tile-sel-change-gb-dmg-dmg-975934db.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-lcdc-tile-sel-change-gb-dmg-dmg-975934db.png",
         "width": 160,
         "height": 144
       }
@@ -4551,9 +4551,9 @@
       "status": "fail",
       "reason": null,
       "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 6.0383149000001595,
+      "runtimeSeconds": 6.096717200000057,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-lcdc-tile-sel-win-change-gb-dmg-dmg-cec19685.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-lcdc-tile-sel-win-change-gb-dmg-dmg-cec19685.png",
         "width": 160,
         "height": 144
       }
@@ -4570,9 +4570,9 @@
       "status": "fail",
       "reason": null,
       "startupSeconds": 1.0999999631167157e-06,
-      "runtimeSeconds": 6.080010199999833,
+      "runtimeSeconds": 6.082732599999872,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-lcdc-win-en-change-multi-8f067cd6-dmg-2e2659c1.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-lcdc-win-en-change-multi-8f067cd6-dmg-2e2659c1.png",
         "width": 160,
         "height": 144
       }
@@ -4589,9 +4589,9 @@
       "status": "fail",
       "reason": null,
       "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 6.068063799999891,
+      "runtimeSeconds": 6.003098800000089,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-lcdc-win-en-change-multi-37be6e90-dmg-5ea411ff.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-lcdc-win-en-change-multi-37be6e90-dmg-5ea411ff.png",
         "width": 160,
         "height": 144
       }
@@ -4607,10 +4607,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 6.033016699999962,
+      "startupSeconds": 1.0000001111620804e-06,
+      "runtimeSeconds": 6.105266000000029,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-lcdc-win-map-change-gb-dmg-dmg-d343d7a3.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-lcdc-win-map-change-gb-dmg-dmg-d343d7a3.png",
         "width": 160,
         "height": 144
       }
@@ -4626,10 +4626,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 6.031306200000017,
+      "startupSeconds": 7.000001005508238e-07,
+      "runtimeSeconds": 6.105261400000018,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-obp0-change-gb-dmg-dmg-43692086.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-obp0-change-gb-dmg-dmg-43692086.png",
         "width": 160,
         "height": 144
       }
@@ -4645,10 +4645,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 6.000000212225132e-07,
-      "runtimeSeconds": 6.019343899999967,
+      "startupSeconds": 7.999999525054591e-07,
+      "runtimeSeconds": 6.0517155,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-scx-high-5-bits-gb-dmg-dmg-bd9b113e.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-scx-high-5-bits-gb-dmg-dmg-bd9b113e.png",
         "width": 160,
         "height": 144
       }
@@ -4664,10 +4664,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 6.025763899999902,
+      "startupSeconds": 1.0000001111620804e-06,
+      "runtimeSeconds": 6.081234600000016,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-scx-low-3-bits-gb-dmg-dmg-e6cdccf4.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-scx-low-3-bits-gb-dmg-dmg-e6cdccf4.png",
         "width": 160,
         "height": 144
       }
@@ -4683,10 +4683,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 7.000001005508238e-07,
-      "runtimeSeconds": 6.016524000000118,
+      "startupSeconds": 1.0000001111620804e-06,
+      "runtimeSeconds": 6.00206100000014,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-scy-change-gb-dmg-dmg-c6113da3.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-scy-change-gb-dmg-dmg-c6113da3.png",
         "width": 160,
         "height": 144
       }
@@ -4702,10 +4702,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 6.048010199999908,
+      "startupSeconds": 8.000001798791345e-07,
+      "runtimeSeconds": 6.047481199999993,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-window-timing-gb-dmg-dmg-67b4de78.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-window-timing-gb-dmg-dmg-67b4de78.png",
         "width": 160,
         "height": 144
       }
@@ -4721,10 +4721,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 1.0000001111620804e-06,
-      "runtimeSeconds": 6.073970899999949,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 6.065057799999977,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-window-timing-wx-0-gb-dmg-dmg-313602fb.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-window-timing-wx-0-gb-dmg-dmg-313602fb.png",
         "width": 160,
         "height": 144
       }
@@ -4740,10 +4740,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 9.000000318337698e-07,
-      "runtimeSeconds": 6.066278999999895,
+      "startupSeconds": 4.999999418942025e-07,
+      "runtimeSeconds": 6.098481200000151,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-wx-4-change-gb-dmg-dmg-a4ee9ce6.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-wx-4-change-gb-dmg-dmg-a4ee9ce6.png",
         "width": 160,
         "height": 144
       }
@@ -4760,9 +4760,9 @@
       "status": "fail",
       "reason": null,
       "startupSeconds": 7.999999525054591e-07,
-      "runtimeSeconds": 6.001171000000113,
+      "runtimeSeconds": 6.039656400000013,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-wx-4-change-sprites-gb-dmg-dmg-6bb9a727.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-wx-4-change-sprites-gb-dmg-dmg-6bb9a727.png",
         "width": 160,
         "height": 144
       }
@@ -4778,10 +4778,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 7.000001005508238e-07,
-      "runtimeSeconds": 6.0785077999998975,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 6.113932499999919,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-wx-5-change-gb-dmg-dmg-39e44f69.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-wx-5-change-gb-dmg-dmg-39e44f69.png",
         "width": 160,
         "height": 144
       }
@@ -4797,10 +4797,10 @@
       "sourceUrl": null,
       "status": "fail",
       "reason": null,
-      "startupSeconds": 6.999998731771484e-07,
-      "runtimeSeconds": 6.044926000000032,
+      "startupSeconds": 9.000000318337698e-07,
+      "runtimeSeconds": 6.110987799999975,
       "screenshot": {
-        "url": "screenshots/emmy/legacy-1797101655/mealybug-tearoom-tests-ppu-m3-wx-6-change-gb-dmg-dmg-96f73ce0.png",
+        "url": "screenshots/emmy/legacy-1797186215/mealybug-tearoom-tests-ppu-m3-wx-6-change-gb-dmg-dmg-96f73ce0.png",
         "width": 160,
         "height": 144
       }
